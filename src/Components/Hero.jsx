@@ -7,8 +7,8 @@ export default function Hero({title,text,buttonText}) {
        <div className='max-w-[1124px] w-full mx-auto flex justify-between items-center'>
         <img src="/src/assets/imgs/headphone.svg" alt="" aria-hidden="true"/>
         <div className="max-w-[445px] w-full flex flex-col gap-12">
-            <h1 className="text-[44px] font-bold tracking-[1.43px] leading-none">{title}</h1>
-            <p className="text-[16px] text-[#0005]">{text}</p>
+            <h1 className="text-[44px] font-bold tracking-[1.43px] leading-none">{title??"...."}</h1>
+            <p className="text-[16px] text-[#0005]">{text??`....`}</p>
             <b className="text-[18px]">$ 1,750</b>
             <div className="flex gap-4">
                 <div className='min-w-[120px] min-h-[48px] flex justify-around items-center bg-[#F1F1F1] select-none'>
